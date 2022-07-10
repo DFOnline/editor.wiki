@@ -45,9 +45,10 @@ Blocks with actions. They follow the data pattern
 ```ts
 {
     id:       "block",
-    block:    string, // Only supports options found in the subtypes.
-    action:   string, // There are lots and will be too many to list. DF doesn't care about what's on it.
+    block:    string,    // Only supports options found in the subtypes.
+    action:   string,    // There are lots and will be too many to list. DF doesn't care about what's on it.
     inverted: "" | "NOT" // If the block is inverted with the NOT arrow. Only IF blocks use this. DF doesn't care about what's on it.
+    args:     Args       // See /wiki/items
 }
 ```
 #### SelectionBlock
@@ -59,8 +60,32 @@ They follow the data pattern
     block:    "event" | "player_action" | "entity_event" | "entity_action" | "set_var" | "game_action" | "repeat" | "control" | "select_obj",
     action:   string,
     target:   "" | "AllPlayers" | "Victim" | "Shooter" | "Damager" | "Killer" | "Default" | "Selection" | "Projectile" | "LastEntity",
-    // The selection of the block, not all encompassed by this type use it. DF doesn't care what is in this, again allowing § codes.
+    // The selection of the block, not all encompassed by this type use it. DF doesn't care what is in this.
     inverted: "" | "NOT" 
+    args:     Args       // See /wiki/items
 }
 ```
 #### SubActionBlock
+Found on a few select by condition blocks, and repeat while. It just takes the action from a condition and puts it onto subAction.  
+Clashing can happen and IF PLAYER seems to take priority. [Source for this line](https://discord.com/channels/471106238923538454/528935415982587904/994337726864306206)
+```ts
+{
+    id:        "block",
+    block:     "if_entity" | "if_game" | "if_player" | "if_var",
+    action:    string,
+    subAction: string, // The sub action used for condition on a block. DF doesn't care what is in this.
+    inverted:  "" | "NOT"
+    args:     Args     // See /wiki/items
+}
+```
+### DataBlock
+These blocks all can be set via a text value in-game. They take their information from the action dump action "dynamic".  
+```ts
+{
+    id:    "block",
+    block: "func" | "call_func" | "process" | "start_process",
+    data:  string  // The name of function/process being called/created
+    args:     Args // See /wiki/items
+}
+```
+There appear to be no limits on the value in data, so colour codes with § work, they can be made unreasonably long, and contain impossible characters, like any other field which df doesn't care about.
