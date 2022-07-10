@@ -45,10 +45,10 @@ Blocks with actions. They follow the data pattern
 ```ts
 {
     id:       "block",
-    block:    string,    // Only supports options found in the subtypes.
-    action:   string,    // There are lots and will be too many to list. DF doesn't care about what's on it.
-    inverted: "" | "NOT" // If the block is inverted with the NOT arrow. Only IF blocks use this. DF doesn't care about what's on it.
-    args:     Args       // See /wiki/items
+    block:    string,     // Only supports options found in the subtypes.
+    action:   string,     // There are lots and will be too many to list. DF doesn't care about what's on it.
+    inverted: "" | "NOT", // If the block is inverted with the NOT arrow. Only IF blocks use this. DF doesn't care about what's on it.
+    args:     Args        // See /wiki/items
 }
 ```
 #### SelectionBlock
@@ -61,8 +61,8 @@ They follow the data pattern
     action:   string,
     target:   "" | "AllPlayers" | "Victim" | "Shooter" | "Damager" | "Killer" | "Default" | "Selection" | "Projectile" | "LastEntity",
     // The selection of the block, not all encompassed by this type use it. DF doesn't care what is in this.
-    inverted: "" | "NOT" 
-    args:     Args       // See /wiki/items
+    inverted: "" | "NOT", 
+    args:     Args // See /wiki/items
 }
 ```
 #### SubActionBlock
@@ -74,7 +74,7 @@ Clashing can happen and IF PLAYER seems to take priority. [Source for this line]
     block:     "if_entity" | "if_game" | "if_player" | "if_var",
     action:    string,
     subAction: string, // The sub action used for condition on a block. DF doesn't care what is in this.
-    inverted:  "" | "NOT"
+    inverted:  "" | "NOT",
     args:     Args     // See /wiki/items
 }
 ```
@@ -84,7 +84,7 @@ These blocks all can be set via a text value in-game. They take their informatio
 {
     id:    "block",
     block: "func" | "call_func" | "process" | "start_process",
-    data:  string  // The name of function/process being called/created
+    data:  string, // The name of function/process being called/created
     args:     Args // See /wiki/items
 }
 ```
