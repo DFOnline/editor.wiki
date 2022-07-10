@@ -1,5 +1,5 @@
-* [Home](/home)
+* [Home](https://github.com/GeorgeRNG/dfonline/wiki/home)
 
 ***
-* [Template](/template)
-* * [Blocks](/blocks)
+* [Template](https://github.com/GeorgeRNG/dfonline/wiki/template)
+* * [Blocks](https://github.com/GeorgeRNG/dfonline/wiki/blocks)
