@@ -1,4 +1,5 @@
 # Blocks
+
 Every block in the blocks array follows the value:
 ```ts
 {
@@ -51,6 +52,7 @@ Blocks with actions. They follow the data pattern
     args:     Args        // See /wiki/items
 }
 ```
+[Args](https://github.com/GeorgeRNG/dfonline/wiki/items)
 #### SelectionBlock
 Perhaps the most common type, which appears to include blocks which don't even use Selections and blocks that don't use Inversion.  
 They follow the data pattern
@@ -65,6 +67,7 @@ They follow the data pattern
     args:     Args // See /wiki/items
 }
 ```
+[Args](https://github.com/GeorgeRNG/dfonline/wiki/items)
 #### SubActionBlock
 Found on a few select by condition blocks, and repeat while. It just takes the action from a condition and puts it onto subAction.  
 Clashing can happen and IF PLAYER seems to take priority. [Source for this line](https://discord.com/channels/471106238923538454/528935415982587904/994337726864306206)
@@ -78,6 +81,7 @@ Clashing can happen and IF PLAYER seems to take priority. [Source for this line]
     args:     Args     // See /wiki/items
 }
 ```
+[Args](https://github.com/GeorgeRNG/dfonline/wiki/items)
 ### DataBlock
 These blocks all can be set via a text value in-game. They take their information from the action dump action "dynamic".  
 ```ts
@@ -88,4 +92,5 @@ These blocks all can be set via a text value in-game. They take their informatio
     args:     Args // See /wiki/items
 }
 ```
+[Args](https://github.com/GeorgeRNG/dfonline/wiki/items)  
 There appear to be no limits on the value in data, so colour codes with § work, they can be made unreasonably long, and contain impossible characters, like any other field which df doesn't care about.
