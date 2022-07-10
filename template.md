@@ -24,6 +24,6 @@ Raw data is in **JSON**, which is then compressed with **gzip**, then finally tu
 The data generally starts with `H4sIAAAAAAAA` in base64.  
 You shouldn't work with raw gzip data, since null bytes are hard to copy and paste. Instead you should do both ungzip and base64 at once (like most tools)  
 
-### template
+## template
 This is how **decoded** data works. (Info found via personal research)  
-The data is a **JSON object**, but only has one value, `blocks`. This is an array of all the blocks.
+The data is a **JSON object**, but only has one value, `blocks`. This is an array of all the [blocks](https://github.com/GeorgeRNG/dfonline/wiki/blocks).
