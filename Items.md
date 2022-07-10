@@ -25,9 +25,9 @@ They all follow the pattern
 All these have the name value in common, which dictates what the value/name of the item is
 ```ts
 {
-    id: "num" | "txt" // variable is different
+    id: "num" | "txt", // variable is different
     data: {
-        name: string // number doesn't use number since % codes can be used.
+        name: string  // number doesn't use number since % codes can be used.
     }
 }
 ```
@@ -35,9 +35,9 @@ All these have the name value in common, which dictates what the value/name of t
 Variables have an extra value in data to store the scope.
 ```ts
 {
-    id: "var"
+    id: "var",
     data: {
-        name:  string
+        name:  string,
         scope: "saved" | "unsaved" | "local" // unsaved is GAME
     }
 }
