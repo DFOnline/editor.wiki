@@ -28,5 +28,5 @@ The actiondump is a JSON object with each value an array of objects with info ab
 * sounds
 * potions
 * cosmetics
-* shops
+* shops  
 An [Icon](https://github.com/GeorgeRNG/dfonline/wiki/icon) type is also often used to represent icons and items.
