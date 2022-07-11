@@ -17,4 +17,16 @@ You can create a Minecraft bot, a dedicated program or set up your own clone of 
 You can use a minecraft mod which I created that attempts to make it easy to do it manually. [getactiondump mod](https://github.com/GeorgeRNG/getactiondump)
 
 ## Data included
-wip
+The actiondump is a JSON object with each value an array of objects with info about each topic.
+* codeblocks
+* actions
+* gameValueCategories
+* gameValues
+* particleCategories
+* particles
+* soundCategories
+* sounds
+* potions
+* cosmetics
+* shops
+An item type is also often used to represent icons and items.
