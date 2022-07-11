@@ -37,3 +37,5 @@ Tags are used for block tags, stored in an array, A tag follows the pattern:
     aliases: string[] // Alternate ways to refer to a tag, usage unknown.
 }
 ```
+## Arguments
+The arguments appear not be stored in the main object, and in the icon. See [arguments](https://github.com/GeorgeRNG/dfonline/wiki/icon#argument)
