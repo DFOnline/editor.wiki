@@ -1,6 +1,7 @@
 # Icon
 Icons are df ways of having a common way of representing menu items.  
-There are many values in tags but often be empty, and are just ignored when making the item.
+There are many values in tags but often be empty, and are just ignored when making the item.  
+DF appears to have variation based on where the icon is, so there could be some error. Tags names ending in `?` are optional
 They follow the pattern
 ```ts
 {
@@ -16,6 +17,13 @@ They follow the pattern
     requireRankAndTokens: boolean,
     advanced:             boolean,   // Advanced actions appear at the bottom, with a line in the lore noting it's advanced.
     loadedItem:           string,    // The item loaded into a crossbow. Uses the same material scheme as in the material tag. Used twice.
-    tags?:                number     // Probably only on actions, and probably is the count of tags on the action.
-    arguments?:           Argument[] // Later
+    tags?:                number,    // Probably only on actions, and probably is the count of tags on the action.
+    arguments?:           Argument[] // Appears on actions
 }
+
+## Argument
+Used for storing information on an action's arguments, stored in the icon for some reason.  
+They follow the pattern
+```ts
+// WIP
+```
