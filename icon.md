@@ -20,10 +20,17 @@ They follow the pattern
     tags?:                number,    // Probably only on actions, and probably is the count of tags on the action.
     arguments?:           Argument[] // Appears on actions
 }
+```
 
 ## Argument
 Used for storing information on an action's arguments, stored in the icon for some reason.  
 They follow the pattern
 ```ts
-// WIP
+{
+    type:        string,  // TO-DO list all possible types
+    plural:      boolean, // If the argument can take multiple values in multiple slots
+    optional:    boolean,
+    description: string[],
+    notes:       string[]
+}
 ```
