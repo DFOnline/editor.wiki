@@ -6,6 +6,6 @@
 * * * [Items](https://github.com/GeorgeRNG/dfonline/wiki/items)  
 
 * [actiondump](https://github.com/GeorgeRNG/dfonline/wiki/actiondump)
-* * [Data]
+* * Data
 * * * [actions](https://github.com/GeorgeRNG/dfonline/wiki/actions)
 * * [Icon](https://github.com/GeorgeRNG/dfonline/wiki/icon)
