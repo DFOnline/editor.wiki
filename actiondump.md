@@ -18,8 +18,8 @@ You can use a minecraft mod which I created that attempts to make it easy to do 
 
 ## Data included
 The actiondump is a JSON object with each value an array of objects with info about each topic.
+* [actions](https://github.com/GeorgeRNG/dfonline/wiki/actions)
 * codeblocks
-* actions
 * gameValueCategories
 * gameValues
 * particleCategories
@@ -29,4 +29,4 @@ The actiondump is a JSON object with each value an array of objects with info ab
 * potions
 * cosmetics
 * shops
-An item type is also often used to represent icons and items.
+An [Icon](https://github.com/GeorgeRNG/dfonline/wiki/icon) type is also often used to represent icons and items.
