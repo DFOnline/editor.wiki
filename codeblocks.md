@@ -7,4 +7,5 @@ It has only that, and the icon. A codeblock goes as such:
     identifier: string, // The name used inside templates. // eg `event`
     item:       Icon
 }
+```
 For info on icon see [this](https://github.com/GeorgeRNG/dfonline/wiki/icon), it contains info on the blocks you place from your inventory.
