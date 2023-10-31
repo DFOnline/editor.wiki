@@ -17,21 +17,22 @@ Arguments follow the pattern
 They all follow the pattern
 ```ts
 {
-    id:   "bl_tag" | "g_val" | "Bitem" | "Bloc" | "num" | "part" | "pot" | "snd" | "txt" | "var" | "vec",
+    id:   "bl_tag" | "g_val" | "Bitem" | "Bloc" | "num" | "part" | "pot" | "snd" | "txt" | "comp" | "pn_el" | "var" | "vec" | "hint",
     data: any
 }
 ```
-### Named: Number, Text, and Variables
+### Named: Numbers, Strings, Components, Parameters, and Variables
+txt is for strings, an artifact of their previous use and names.  
 All these have the name value in common, which dictates what the value/name of the item is
 ```ts
 {
-    id: "num" | "txt", // variable is different
+    id: "num" | "txt" | "comp", // variable and param is different
     data: {
         name: string  // number doesn't use number since % codes can be used.
     }
 }
 ```
-#### Var
+#### Variable
 Variables have an extra value in data to store the scope.
 ```ts
 {
@@ -39,6 +40,21 @@ Variables have an extra value in data to store the scope.
     data: {
         name:  string,
         scope: "saved" | "unsaved" | "local" // unsaved is GAME
+    }
+}
+```
+#### Parameter
+```ts
+{
+    id: "pn_el",
+    data: {
+        name: string, // Short for `pattern_element`. Parameters, each bullet in a actions Chest Parameters is a pattern internally.
+        type: 'txt' | 'comp' | 'num' | 'loc' | 'vec' | 'snd' | 'part' | 'pot' | 'item' | 'any' | 'var' | 'list' | 'dict'.
+        plural?: boolean, // You can't have plural `var` type params, or if has a default value.
+        optional?: boolean // Ditto, I think.
+        note?: string, // Next line after arrows
+        description?: string, // Same line as the name with a dash behind it.
+        default: Item, // See #item, must match the selected type, cannot be used on var, list, or dict yet (expression items?).       
     }
 }
 ```
@@ -151,4 +167,12 @@ Block tags are the option in the bottom right of a chest, going to the left.
         block:  "call_func" | "control" | "else" | "entity_action" | "entity_event" | "event" | "func" | "game_action" | "if_entity" | "if_game" | "if_player" | "if_var" | "player_action" | "process" | "repeat" | "select_obj" | "set_var" | "start_process"
     }
 }
+```
+### Hints
+```
+{
+    id: 'hint',
+    data: {
+        id: 'function' // You can select something else, it'll show an error.
+    }
 ```
