@@ -165,6 +165,7 @@ Block tags are the option in the bottom right of a chest, going to the left.
         tag:    string, // The name of the tag.
         action: string, // The action (or subAction) on the block.
         block:  "call_func" | "control" | "else" | "entity_action" | "entity_event" | "event" | "func" | "game_action" | "if_entity" | "if_game" | "if_player" | "if_var" | "player_action" | "process" | "repeat" | "select_obj" | "set_var" | "start_process"
+        variable?: Variable // Variable tags.
     }
 }
 ```
