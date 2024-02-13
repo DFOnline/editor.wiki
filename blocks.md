@@ -45,11 +45,12 @@ Else is simple, has no dynamic values, and follows data pattern
 Blocks with actions. They follow the data pattern
 ```ts
 {
-    id:       "block",
-    block:    string,     // Only supports options found in the subtypes.
-    action:   string,     // There are lots and will be too many to list. DF doesn't care about what's on it.
-    inverted: "" | "NOT", // If the block is inverted with the NOT arrow. Only IF blocks use this. DF doesn't care about what's on it.
-    args:     Args        // See /wiki/items
+    id:        "block",
+    block:     string,     // Only supports options found in the subtypes.
+    action:    string,     // There are lots and will be too many to list. DF doesn't care about what's on it.
+ // inverted:  "" | "NOT", // If the block is inverted with the NOT arrow. Only IF blocks use this. DF doesn't care about what's on it.
+    attribute: "" | "LS-CANCEL" | "NOT", // Deprecates inverted, events which can be automatically cancelled with the cancel scythe use this.
+    args:      Args        // See /wiki/items
 }
 ```
 [Args](https://github.com/GeorgeRNG/dfonline/wiki/items)
@@ -63,7 +64,7 @@ They follow the data pattern
     action:   string,
     target:   "" | "AllPlayers" | "Victim" | "Shooter" | "Damager" | "Killer" | "Default" | "Selection" | "Projectile" | "LastEntity",
     // The selection of the block, not all encompassed by this type use it. DF doesn't care what is in this.
-    inverted: "" | "NOT", 
+    attribute: "" | "LS-CANCEL" | "NOT", 
     args:     Args // See /wiki/items
 }
 ```
@@ -77,7 +78,7 @@ Clashing can happen and IF PLAYER seems to take priority. [Source for this line]
     block:     "if_entity" | "if_game" | "if_player" | "if_var",
     action:    string,
     subAction: string, // The sub action used for condition on a block. DF doesn't care what is in this.
-    inverted:  "" | "NOT",
+    attribute: "" | "LS-CANCEL" | "NOT",
     args:     Args     // See /wiki/items
 }
 ```
