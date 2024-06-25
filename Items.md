@@ -39,7 +39,7 @@ Variables have an extra value in data to store the scope.
     id: "var",
     data: {
         name:  string,
-        scope: "saved" | "unsaved" | "local" // unsaved is GAME
+        scope: "saved" | "unsaved" | "local" | "line" // unsaved is GAME
     }
 }
 ```
@@ -170,10 +170,11 @@ Block tags are the option in the bottom right of a chest, going to the left.
 }
 ```
 ### Hints
-```
+```ts
 {
     id: 'hint',
     data: {
         id: 'function' // You can select something else, it'll show an error.
     }
+}
 ```
